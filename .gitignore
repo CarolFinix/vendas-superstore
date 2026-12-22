@@ -1,0 +1,13 @@
+# Ambiente virtual (cada pessoa recria o seu com o requirements.txt)
+.venv/
+
+# Credenciais do banco de dados (nunca publicar)
+.env
+
+# Arquivo original da base (disponível no Kaggle)
+data/raw/
+
+# Arquivos temporários do Python, do Jupyter e do Excel
+__pycache__/
+.ipynb_checkpoints/
+~$*.xlsx
